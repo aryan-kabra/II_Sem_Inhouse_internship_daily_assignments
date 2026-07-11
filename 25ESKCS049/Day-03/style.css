@@ -1,0 +1,24 @@
+body{
+    margin: 0;
+    font-family: Arial;
+}
+
+
+html{
+    scroll-behavior: smooth;
+}
+
+
+.card:hover{
+    transform: scale(1.05);
+    transition: 0.3s;
+
+}
+.row{
+    justify-content: end;
+}
+.logo{
+    justify-content: center;
+    align-items: center;
+
+}

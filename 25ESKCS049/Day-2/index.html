@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission</title>
+    <link rel="stylesheet" href="MiniChallenge2.css">
+</head>
+<body>
+   <div class="main">
+    <form>
+        <h1>
+           <center> College Admission Form </center> 
+        </h1>
+
+        <h2> <center>Personal Details</h2></center>
+<div class="div">
+        <div class="name"> 
+        <label for="username"> Name of the Student </label><br>
+        <input type="text" placeholder="Enter Full Name"required><br>
+        </div>
+
+        <div class="name">
+          <label for="Name"> Father's Name </label><br>
+        <input type="text" placeholder="Enter Full Name"required><br>  
+        </div>
+        </div>
+
+        <div>
+          <label for="Name"> Mother's Name </label><br>
+        <input type="text" placeholder="Enter Full Name"required><br>  
+        </div>
+
+        <div>
+            <label for="birthDate"> Date of Birth </label><br>
+            <input type="date" placeholder="Enter Birth Date" required><br>
+        </div>
+
+        <div>
+        <label> Gender </label><br>
+                <div class="male"><input type="radio" id="male" name="gender" value="Male" >
+                <label for="male">Male</label></div>
+               <div class="female"> <input type="radio" id="female" name="gender"  value="Female" >
+                <label for="female">Female</label></div>
+                </div>
+
+        <div>
+            <label for="phoneNumber"> Contact Number </label><br>
+            <input type="tel" placeholder="Enter Number"required><br>
+        </div>
+
+        <div>
+            <label for="email"> Student's Email Address </label><br>
+            <input type="email" placeholder="Enter email"required><br>
+        </div>
+
+        <div>
+            <label for="state">Choose Your City:</label><br>
+            <select>
+                <option value="Select" >Select</option>
+                <option value="Jaipur">Jaipur</option>
+                <option value="Bhilwara">Bhilwara</option>
+                <option value="Bharartpur">Bharartpur</option>
+                <option value="Ajmer">Ajmer</option>
+                <option value="Udaipur">Udaipur</option>
+                <option value="Jodhpur">Jodhpur</option>
+                <option value="Bikaner">Bikaner</option>
+
+            </select>
+        </div>
+
+        <div>
+            <label for="address">Residential Address:</label><br>
+            <input type="text" id="address" name="address" placeholder="Enter your Address"><br>
+        </div>
+
+        <h2><center> Academic Details </center> </h2>
+
+        <div class="table">
+            <table>
+            <thead>
+                <tr>
+                    <th>
+                        Class       
+                    </th>
+                    <th>
+                    Board
+                    </th>
+                    <th>
+                        Passing Year
+                    </th>
+                    <th>
+                        School Name
+                    </th>
+        
+                    <th>
+                        Percentage Obtained
+                    </th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                         Class X 
+                    </td>
+                    <td>
+<input type="text" name="10th_board" placeholder="e.g., CBSE / ICSE" required></td>
+                    </td>
+                    <td>
+<input type="number" name="10th_year" placeholder="XXXX" required></td>
+                    </td>
+                    <td>
+<input type="text" name="10th_school" placeholder="Enter School Name" required></td>
+                    </td>
+                    <td>
+<input type="text" name="10th_school" placeholder="Enter percentage" required></td>
+                    </td>
+                    
+                </tr>
+
+                <tr>
+                    <td>
+                         Class XII 
+                    </td>
+                    <td>
+<input type="text" name="12th_board" placeholder="e.g., CBSE / ICSE" required></td>
+                    </td>
+                    <td>
+<input type="number" name="12th_year" placeholder="XXXX" required></td>
+                    </td>
+                    <td>
+<input type="text" name="12th_school" placeholder="Enter School Name" required></td>
+                    </td>
+                    <td>
+<input type="text" name="12th_school" placeholder="Enter percentage" required></td>
+                    </td>
+                    
+                </tr>
+
+            </tbody>
+            </table>
+        </div>
+
+<div><h4>
+    <input type="checkbox" name="declaration_agreement">
+    <label for="declaration">I hereby declare that all the information provided by me is trustable.</label>
+    </h4>
+</div>
+
+<div>
+    <button type="submit" id="color"> Submit </button>
+</div>
+
+    </form>
+   </div> 
+</body>
+</html>

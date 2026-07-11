@@ -1,0 +1,15 @@
+
+
+CREATE DATABASE IF NOT EXISTS student_portal;
+USE student_portal;
+
+CREATE TABLE IF NOT EXISTS students (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL UNIQUE,
+    cgpa DECIMAL(3,2) NOT NULL,
+    course VARCHAR(100) NOT NULL,
+    address TEXT NOT NULL,
+    photo VARCHAR(255) NOT NULL,
+    date_registered TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
